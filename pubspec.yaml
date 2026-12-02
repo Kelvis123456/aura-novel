@@ -20,7 +20,7 @@ dependencies:
   pdf: ^3.10.8
   archive: ^4.5.0
   share_plus: ^10.1.4
-  file_picker: ^8.0.7
+  file_picker: ^11.0.3
   llamadart: ^0.17.5
 
 dev_dependencies:
