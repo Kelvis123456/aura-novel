@@ -10,7 +10,7 @@ dependencies:
   flutter:
     sdk: flutter
 
-  http: ^1.2.0
+  http: ^1.7.0
 
   flutter_secure_storage: ^9.0.0
   sqflite: ^2.4.6
